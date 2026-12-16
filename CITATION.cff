@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use LUAR, please cite the following paper."
+title: "Learning Universal Authorship Representations"
+repository-code: https://github.com/llnl/LUAR
+authors:
+  - family-names: Rivera-Soto
+    given-names: Rafael A.
+  - family-names: Miano
+    given-names: Olivia Elizabeth
+  - family-names: Ordonez
+    given-names: Juanita
+  - family-names: Chen
+    given-names: Barry Y.
+  - family-names: Khan
+    given-names: Aleem
+  - family-names: Bishop
+    given-names: Marcus
+  - family-names: Andrews
+    given-names: Nicholas
+preferred-citation:
+  type: conference-paper
+  title: "Learning Universal Authorship Representations"
+  authors:
+    - family-names: Rivera-Soto
+      given-names: Rafael A.
+    - family-names: Miano
+      given-names: Olivia Elizabeth
+    - family-names: Ordonez
+      given-names: Juanita
+    - family-names: Chen
+      given-names: Barry Y.
+    - family-names: Khan
+      given-names: Aleem
+    - family-names: Bishop
+      given-names: Marcus
+    - family-names: Andrews
+      given-names: Nicholas
+  collection-title: Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing
+  year: 2021
+  start: 913
+  end: 919
+  doi: 10.18653/v1/2021.emnlp-main.70
+  url: https://aclanthology.org/2021.emnlp-main.70/
